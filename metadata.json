@@ -1,0 +1,6 @@
+{
+  "name": "SmartUpgrade AI",
+  "description": "Student smartphone upgrade and launch-offer analyzer for the iQOO 16 and iQOO 16s launch in India, with deterministic No-Cost EMI GST math and AI fine-print decoding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
